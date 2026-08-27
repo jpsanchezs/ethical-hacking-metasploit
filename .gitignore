@@ -1,0 +1,8 @@
+
+*.exe
+*.vmdk
+*.vhd
+*.ova
+*.qcow2
+
+lab-images/
