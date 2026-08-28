@@ -1,8 +1,15 @@
 
 *.exe
+*.elf
+
+*.qcow2
 *.vmdk
 *.vhd
+*.vdi
 *.ova
-*.qcow2
+*.iso
 
 lab-images/
+
+.DS_Store
+Thumbs.db
